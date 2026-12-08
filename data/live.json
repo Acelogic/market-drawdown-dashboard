@@ -1,41 +1,41 @@
 {
   "quotes": {
     "sp500": {
-      "price": 7222.54,
+      "price": 7257.08,
       "previousClose": 6845.5,
       "marketState": "UNKNOWN",
       "fiftyTwoWeekHigh": 7844.52,
       "fiftyTwoWeekLow": 6316.91,
       "ytdLow": 6316.91,
       "drawdownAtLow": -19.47,
-      "drawdownCurrent": -7.93,
-      "gainFromLow": 14.34,
-      "gainToATH": 8.61
+      "drawdownCurrent": -7.49,
+      "gainFromLow": 14.88,
+      "gainToATH": 8.09
     },
     "ndx": {
-      "price": 26454.18,
+      "price": 26691.38,
       "previousClose": 25249.85,
       "marketState": "UNKNOWN",
       "fiftyTwoWeekHigh": 31361.37,
       "fiftyTwoWeekLow": 22841.42,
       "ytdLow": 22841.42,
       "drawdownAtLow": -27.17,
-      "drawdownCurrent": -15.65,
-      "gainFromLow": 15.82,
-      "gainToATH": 18.55
+      "drawdownCurrent": -14.89,
+      "gainFromLow": 16.86,
+      "gainToATH": 17.5
     },
     "ixic": {
-      "price": 23826.03,
+      "price": 24026.1,
       "previousClose": 23241.99,
       "marketState": "UNKNOWN",
       "fiftyTwoWeekHigh": 27722.75,
       "fiftyTwoWeekLow": 20690.25,
       "ytdLow": 20690.25,
       "drawdownAtLow": -25.37,
-      "drawdownCurrent": -14.06,
-      "gainFromLow": 15.16,
-      "gainToATH": 16.35
+      "drawdownCurrent": -13.33,
+      "gainFromLow": 16.12,
+      "gainToATH": 15.39
     }
   },
-  "timestamp": "2026-12-08T08:55:47.219014+00:00"
+  "timestamp": "2026-12-08T22:44:41.272247+00:00"
 }
