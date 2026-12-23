@@ -1,16 +1,16 @@
 {
   "quotes": {
     "sp500": {
-      "price": 7349.16,
+      "price": 7318.07,
       "previousClose": 6845.5,
       "marketState": "UNKNOWN",
       "fiftyTwoWeekHigh": 7844.52,
       "fiftyTwoWeekLow": 6316.91,
       "ytdLow": 6316.91,
       "drawdownAtLow": -19.47,
-      "drawdownCurrent": -6.31,
-      "gainFromLow": 16.34,
-      "gainToATH": 6.74
+      "drawdownCurrent": -6.71,
+      "gainFromLow": 15.85,
+      "gainToATH": 7.19
     },
     "ndx": {
       "price": 27528.26,
@@ -37,5 +37,5 @@
       "gainToATH": 12.03
     }
   },
-  "timestamp": "2026-12-23T00:26:00.713375+00:00"
+  "timestamp": "2026-12-23T03:55:48.216146+00:00"
 }
